@@ -2,7 +2,7 @@
 
 Free interactive checker for whether a worker is an employee or an independent contractor under the U.S. Department of Labor's 2026 final rule: the economic reality test with two core factors (the nature and degree of control over the work; the worker's opportunity for profit or loss based on initiative and/or investment) and three other factors (skill required, degree of permanence, integrated unit of production), plus the rule-wide actual-practice principle. 18 questions → misclassification risk score (0–100), factor-by-factor result, remediation checklist, and a warning for the stricter ABC tests in California (Lab. Code §2775, AB 5), Massachusetts (G.L. c. 149 §148B) and New Jersey (N.J.S.A. 43:21-19(i)(6)). Shareable URL and PNG result card. No sign-up; nothing leaves the browser.
 
-Live: https://looda0608-art.github.io/dol-worker-classification/
+Live: https://loodatools.com/dol-worker-classification/
 
 - `index.html` — page, SEO meta, FAQ JSON-LD, GA4 (G-T49T0RE5WC), Kmong EN banner
 - `engine.js` — scoring engine, factor definitions, state ABC tests (browser + tests)

@@ -330,7 +330,7 @@
     line('DOL 2026 final rule: two core factors (control; opportunity for profit or loss) + three other factors (skill, permanence, integrated unit) + actual practice. If both core factors point the same way, that is substantially likely the classification.', 528, 17, 400, '#93a4bd');
     line('Sources: DOL final rule 91 FR 75646 (Nov. 23, 2026; effective Jan 22, 2027); DOL Fact Sheet 13 (Nov. 2026); 29 CFR 795.105; CA Lab. Code §2775; MA G.L. c. 149 §148B; NJ N.J.S.A. 43:21-19(i)(6). Not legal advice.', 558, 17, 400, '#93a4bd');
     ctx.fillStyle = '#60a5fa'; ctx.font = '700 19px Arial, sans-serif';
-    ctx.fillText('looda0608-art.github.io/dol-worker-classification/', 56, 636);
+    ctx.fillText('loodatools.com/dol-worker-classification/', 56, 636);
     return cv;
   }
 
