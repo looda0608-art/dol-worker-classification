@@ -16,3 +16,26 @@ Live: https://loodatools.com/dol-worker-classification/
 Not legal advice.
 
 Sources: DOL WHD final rule 91 FR 75646 (Nov. 23, 2026), RIN 1235-AA46, Docket WHD-2026-0001, effective Jan. 22, 2027; DOL 2026 rulemaking page & FAQs; Fact Sheet #13 (revised Nov. 2026); Examples Analyzing the Economic Reality Factors in 29 CFR 795.105(d); Cal. Lab. Code §2775; G.L. c. 149 §148B; N.J.S.A. 43:21-19(i)(6); Hargrove v. Sleepy's, 220 N.J. 289 (2015); N.J.A.C. 12:11; 29 U.S.C. §218.
+
+---
+
+## Live tool & hubs
+
+**https://loodatools.com/dol-worker-classification/** — free, no sign-up. Every answer is scored in your browser: nothing you enter about a worker or a business leaves the page.
+
+Part of [LoodaTools](https://loodatools.com/) — free, browser-local calculators and file tools. [English hub](https://loodatools.com/en/) · [한국어 허브](https://loodatools.com/) · [About](https://loodatools.com/about.html) · [Privacy](https://loodatools.com/privacy.html)
+
+## Related calculators
+
+| Calculator | Live | What it pairs with |
+|---|---|---|
+| W-2 vs 1099 true cost | https://loodatools.com/w2-vs-1099-cost/ | what the classification costs once it is decided |
+| LLC vs S-Corp (SCorpSwitch) | https://loodatools.com/scorpswitch/ | the entity question that follows classification |
+| Invoice generator + quarterly tax reserve | https://loodatools.com/invoice-tax-reserve/ | billing a contractor properly, with the tax held back |
+| STR loophole checker | https://loodatools.com/str-loophole/ | material participation, from the real-estate side |
+
+## Keywords
+
+**English:** DOL worker classification checker, employee or independent contractor 2026, FLSA economic reality test, 91 FR 75646, 29 CFR 795.105, AB 5 ABC test California, Massachusetts ABC test, New Jersey ABC test, misclassification risk score, independent contractor compliance, no sign-up checker
+
+**한국어:** 미국 근로자 분류 체커, 직원 계약직 판정, FLSA 경제적 실질 테스트, 1099 오분류 리스크, AB5 ABC 테스트, 무가입 체커
