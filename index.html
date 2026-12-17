@@ -144,6 +144,38 @@
   ]
 }
 </script>
+<style id="dens-css">
+.dens-answer{max-width:1080px;margin:18px auto 0;padding:14px 18px;border-left:4px solid #2563eb;border-radius:12px;background:rgba(37,99,235,.08);line-height:1.6;font-size:15.5px}
+.dens-answer p{margin:0 0 8px}
+.dens-answer p:last-child{margin-bottom:0}
+.dens-answer .dens-no{font-size:14.2px;opacity:.92}
+.dens-block{max-width:1080px;margin:26px auto 0;padding:20px 22px;box-sizing:border-box;border:1px solid rgba(127,127,127,.35);border-radius:16px;background:rgba(127,127,127,.06)}
+.dens-block h2{margin:0 0 10px;font-size:22px;line-height:1.3}
+.dens-block h3{margin:18px 0 6px;font-size:16.5px}
+.dens-block p,.dens-block li{font-size:14.8px;line-height:1.62}
+.dens-block ul{padding-left:20px;margin:6px 0 10px}
+.dens-block a{text-decoration:underline;text-underline-offset:2px}
+.dens-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 4px}
+.dens-tbl{width:100%;border-collapse:collapse;font-size:13.8px;line-height:1.45;min-width:560px}
+.dens-tbl th,.dens-tbl td{border:1px solid rgba(127,127,127,.35);padding:7px 9px;text-align:left;vertical-align:top}
+.dens-tbl thead th{background:rgba(127,127,127,.14);font-weight:700;white-space:nowrap}
+.dens-tbl tr:nth-child(even) td{background:rgba(127,127,127,.04)}
+.dens-note{font-size:12.6px;opacity:.72;margin:4px 0 0}
+.dens-src{font-size:13.6px;line-height:1.7;margin:10px 0 0}
+.dens-src a{text-decoration:underline;text-underline-offset:2px}
+.dens-assume{max-width:1080px;margin:26px auto 0;padding:16px 20px;box-sizing:border-box;border:1px dashed rgba(127,127,127,.55);border-radius:14px;background:rgba(127,127,127,.05);font-size:13.8px;line-height:1.6}
+.dens-assume h2{font-size:16px;margin:0 0 6px}
+.dens-assume ul{margin:4px 0 0;padding-left:20px}
+.dens-assume li{margin:0 0 3px}
+.dens-more{max-width:1080px;margin:26px auto 0;padding:0 0 4px;font-size:14.8px;line-height:1.7}
+.dens-more h2{font-size:18px;margin:0 0 6px}
+.dens-more a{text-decoration:underline;text-underline-offset:2px}
+.ad-slot{margin:26px auto;clear:both;text-align:center;max-width:1080px}
+.ad-slot[hidden]{display:none}
+.ad-slot:not([hidden]){min-height:280px}
+@media(max-width:600px){.ad-slot:not([hidden]){min-height:250px}}
+@media(max-width:560px){.dens-block{padding:16px 14px}.dens-answer{padding:12px 14px}}
+</style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T49T0RE5WC"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -151,6 +183,7 @@
   gtag('js', new Date());
   gtag('config', 'G-T49T0RE5WC');
 </script>
+
 </head>
 <body>
 <header class="topbar">
@@ -179,6 +212,12 @@
       <span>✓ No sign-up · nothing leaves your browser</span>
     </div>
   </section>
+
+<section class="dens-answer" aria-label="Short answer">
+  <p><strong>Short answer.</strong> Under the U.S. Department of Labor&rsquo;s 2026 final rule (<a href="https://www.federalregister.gov/d/2026-23777" target="_blank" rel="noopener nofollow">91 FR 75646</a>, effective <strong>January 22, 2027</strong>), two <strong>core factors</strong> decide most classifications: the nature and degree of control over the work, and the worker&rsquo;s opportunity for profit or loss. When both point the same way, the three <strong>other factors</strong> &mdash; skill, permanence and whether the work is part of an integrated unit of production &mdash; are highly unlikely to outweigh them. &ldquo;The actual practice of the parties involved is more relevant than what may be contractually or theoretically possible&rdquo;: a 1099-NEC or a contractor agreement never decides status by itself. California (Labor Code &sect;2775), Massachusetts (G.L. c. 149 &sect;148B) and New Jersey (N.J.S.A. 43:21-19(i)(6)) still apply the stricter <strong>ABC test</strong>, which the federal rule does not preempt.</p>
+  <p class="dens-no"><strong>Don&rsquo;t use this calculator if</strong> you need a legal opinion, an IRS Form SS-8 or DOL determination, or a state that uses its own multi-factor test &mdash; this is a screening illustration built from the rule&rsquo;s five factors plus the actual-practice check, not a ruling.</p>
+</section>
+<div class="ad-slot" data-ad-slot="top" hidden></div>
 
   <section id="checker" class="calc" aria-labelledby="checkerTitle">
     <h2 id="checkerTitle">The checker</h2>
@@ -269,7 +308,10 @@
     </div>
   </section>
 
-  <section id="rule" class="rules card">
+  <div class="ad-slot" data-ad-slot="result" hidden></div>
+
+
+<section id="rule" class="rules card">
     <h2>The DOL 2026 final rule — key facts</h2>
     <div class="tablewrap">
       <table class="tbl">
@@ -311,7 +353,38 @@
     </ul>
   </section>
 
-  <section id="faq" class="faq card">
+  <section class="dens-block" id="traps" aria-labelledby="trapsTitle">
+  <h2 id="trapsTitle">Two misclassification traps that cost real money</h2>
+  <h3>1 &middot; &ldquo;We have a contractor agreement and send a 1099-NEC&rdquo; is not a defense</h3>
+  <p>Under the rule, actual practice beats contract language. Take a worker paid $25 an hour as a 1099 who works
+  45 hours a week, all year, under your scheduling and direction. Reclassified under the FLSA, the 5 overtime hours a
+  week owe the 1.5&times; rate: the extra half-time premium is 260 hours &times; $12.50 = <strong>$3,250 a year</strong>.
+  FLSA liquidated damages can double that to about $6,500, and the lookback runs 2 years (3 if willful) before
+  penalties.</p>
+  <h3>2 &middot; California&rsquo;s ABC test fails on prong B</h3>
+  <p>In California (Labor Code &sect;2775, AB 5 as amended by AB 2257), Massachusetts and New Jersey the hiring business
+  must prove all three prongs: (A) freedom from control, (B) work outside the usual course of the business, and
+  (C) an independently established trade. A courier or cleaner doing the company&rsquo;s core work fails prong B no matter
+  how the federal test scores. California willful misclassification carries a civil penalty of
+  <strong>$5,000&ndash;$25,000 per violation</strong> (Labor Code &sect;226.8).</p>
+  <h3>Federal economic reality test vs IRS common-law test vs state ABC test</h3>
+  <div class="dens-scroll">
+  <table class="dens-tbl">
+    <thead><tr><th>Test</th><th>What it covers</th><th>What decides</th><th>After Jan 22, 2027</th></tr></thead>
+    <tbody>
+      <tr><td>DOL 2026 economic reality test</td><td>FLSA, FMLA, MSPA (91 FR 75646)</td><td>2 core factors (control; profit or loss) + 3 other factors (skill, permanence, integrated unit); actual practice beats the contract</td><td>The rule itself</td></tr>
+      <tr><td>IRS common-law test</td><td>Federal income tax, FICA, FUTA &mdash; Form SS-8, Pub. 15-A</td><td>Behavioral control, financial control, type of relationship; all facts weighed</td><td>Unchanged by the DOL rule</td></tr>
+      <tr><td>State ABC test</td><td>CA, MA, NJ wage, unemployment and wage-payment laws</td><td>A: free from control &middot; B: outside the usual course of business &middot; C: independently established trade &mdash; all three, or employee</td><td>Not preempted (29 U.S.C. &sect;218)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Hiring for a contract role? Price the difference between a W-2 hire and a 1099 contractor with the
+  <a href="https://loodatools.com/w2-vs-1099-cost/">W-2 vs 1099 true cost calculator</a>, and see what a 1099 should set
+  aside each quarter with the <a href="https://loodatools.com/invoice-tax-reserve/">invoice generator + tax reserve
+  calculator</a>.</p>
+</section>
+
+<section id="faq" class="faq card">
     <h2>Frequently asked questions</h2>
     <details open>
       <summary>What is the DOL’s 2026 independent contractor rule?</summary>
@@ -361,9 +434,22 @@
       <li>Prior rules for comparison: 2024 rule, 89 FR 1638 (Jan. 10, 2024), stopped May 1, 2025; 2021 rule, 86 FR 1168 (Jan. 7, 2021).</li>
     </ul>
     <p class="disclaimer">This tool provides general information and illustrations for educational purposes only. It is not legal advice and does not create an attorney-client relationship. Classification depends on all the facts — consult an employment lawyer or the DOL Wage and Hour Division (1-866-4USWAGE) before acting.</p>
+  
+<p class="dens-src"><strong>Official sources:</strong> <a href="https://www.federalregister.gov/d/2026-23777" target="_blank" rel="noopener nofollow">Final rule, 91 FR 75646 (Nov. 23, 2026)</a> · <a href="https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking" target="_blank" rel="noopener nofollow">DOL WHD 2026 rulemaking &amp; FAQ</a> · <a href="https://www.dol.gov/agencies/whd/fact-sheets/13-flsa-employment-relationship" target="_blank" rel="noopener nofollow">DOL Fact Sheet #13</a> · <a href="https://www.law.cornell.edu/uscode/text/29/218" target="_blank" rel="noopener nofollow">29 U.S.C. &sect;218</a> · <a href="https://www.irs.gov/forms-pubs/about-form-ss-8" target="_blank" rel="noopener nofollow">IRS Form SS-8</a> · <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&amp;sectionNum=2775" target="_blank" rel="noopener nofollow">California Labor Code &sect;2775</a> · <a href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section148B" target="_blank" rel="noopener nofollow">Mass. G.L. c. 149 &sect;148B</a> · <a href="https://www.nj.gov/labor/" target="_blank" rel="noopener nofollow">N.J. Department of Labor</a></p>
   </section>
 
-  <section class="more" aria-labelledby="moreTitle">
+  <div class="dens-assume">
+  <h2>Assumptions &amp; limitations</h2>
+  <ul>
+    <li><strong>Rule basis:</strong> DOL 2026 final rule, 91 FR 75646, effective Jan 22, 2027 &mdash; FLSA, FMLA and MSPA only.</li>
+    <li><strong>Tax / rule year:</strong> 2026&ndash;2027. This is general information and a screening illustration, not legal advice.</li>
+    <li><strong>Scoring:</strong> six sections (five factors + actual-practice check). Core factors 25% each, other factors 10% each, actual practice 20%; &ldquo;Not sure&rdquo; scores 0.5; a factor &ldquo;leans employee&rdquo; at 0.60 or more.</li>
+    <li><strong>State law:</strong> only the ABC tests of California, Massachusetts and New Jersey are flagged; exemptions (e.g. California Labor Code &sect;&sect;2775&ndash;2787) and other state tests are not evaluated.</li>
+    <li>No IRS common-law scoring, NLRA, workers&rsquo; compensation or unemployment-insurance tests. Penalty examples are federal FLSA figures (2-year lookback, 3 if willful) plus liquidated damages; state penalties are additional.</li>
+  </ul>
+</div>
+
+<section class="more" aria-labelledby="moreTitle">
     <h2 id="moreTitle">More free US tax &amp; business checkers</h2>
     <div class="moregrid">
       <a href="https://loodatools.com/invoice-tax-reserve/">Free Invoice Generator + Quarterly Tax Reserve (1040-ES)</a>
